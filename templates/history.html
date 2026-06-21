@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction History</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <h1>Prediction History</h1>
+
+    {% for record in records %}
+        <div>
+            <p>Area: {{ record.area }}</p>
+            <p>Bedrooms: {{ record.bedrooms }}</p>
+            <p>Bathrooms: {{ record.bathrooms }}</p>
+            <p>Location: {{ record.location }}</p>
+            <p>Price: ₹{{ record.predicted_price }}</p>
+            <hr>
+        </div>
+    {% endfor %}
+
+    <h2>Price Trend</h2>
+
+    <img src="/static/history_chart.png" width="500">
+
+    <br><br>
+
+    <a href="/">Back</a>
+
+</body>
+</html>

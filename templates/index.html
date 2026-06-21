@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>House Price Predictor</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <h1>🏠 House Price Prediction</h1>
+
+    <h2>Model Accuracy: {{ accuracy }}%</h2>
+
+    <form action="/predict" method="POST">
+        <input type="number" name="area" placeholder="Area" required>
+
+        <input type="number" name="bedrooms" placeholder="Bedrooms" required>
+
+        <input type="number" name="bathrooms" placeholder="Bathrooms" required>
+
+        <input type="number" name="location" placeholder="Location Code" required>
+
+        <button type="submit">Predict Price</button>
+    </form>
+
+    <br>
+
+    <a href="/history">View Prediction History</a>
+
+</body>
+</html>
